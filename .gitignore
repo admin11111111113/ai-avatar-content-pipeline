@@ -1,0 +1,55 @@
+# Personal configuration and secrets
+config.json
+tg_token.txt
+*.env
+.groqkeys
+.admin_key
+
+# Runtime state, caches, logs
+*_state.json
+pilot_status.json
+problems_state.json
+measure_status.json
+heygen_budget.json
+analysis*.json
+stats.json
+retention.json
+trend_alert.json
+login_alert.json
+sfx_history.json
+cand_cache_*.json
+show_hold.txt
+errors_cleared.txt
+*.log
+*.lock
+*.lock.pid
+*.lock.pid.alert
+*.tmp
+notify.ps1
+ask.ps1
+BANK_STOP
+
+# Media and working folders
+in/
+out/
+src/
+work/
+plans/
+reports/
+diag/
+thumbs/
+research/
+assets/
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.jpg
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.bak*

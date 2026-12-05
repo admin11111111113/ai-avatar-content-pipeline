@@ -1,0 +1,6 @@
+playwright>=1.45
+yt-dlp>=2024.10.0
+Pillow>=10.0
+numpy>=1.26
+faster-whisper>=1.0   # optional: local fallback when Groq Whisper is unavailable
+# External tools (not pip): ffmpeg + ffprobe on PATH, Google Chrome, Claude Code CLI (`claude`) for script writing
